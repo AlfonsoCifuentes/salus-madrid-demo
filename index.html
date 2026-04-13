@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salus Madrid | Centro de Especialidades Médicas</title>
+    <meta name="description" content="Centro médico de confianza en el corazón de Madrid. Especialidades en cardiología, odontología, dermatología y más. Pide tu cita online.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">Salus<span>Madrid</span></div>
+            <ul>
+                <li><a href="#especialidades">Especialidades</a></li>
+                <li><a href="#cuadro-medico">Cuadro Médico</a></li>
+                <li><a href="#citas" class="btn-primary">Pedir Cita</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <h1>Tu salud, siempre en buenas manos</h1>
+                <p>Centro de Especialidades Médicas en Madrid. Pide cita hoy mismo y recupera tu bienestar con los mejores especialistas.</p>
+                <div class="hero-actions">
+                    <a href="#citas" class="btn-primary btn-lg">Pedir Cita →</a>
+                    <a href="#especialidades" class="btn-secondary btn-lg">Ver especialidades</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="especialidades" class="container">
+            <h2 class="section-title">Nuestras Especialidades</h2>
+            <div class="grid">
+                <div class="card">
+                    <div class="icon">🫀</div>
+                    <h3>Cardiología</h3>
+                    <p>Cuidado integral de tu corazón con tecnología de vanguardia.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🦷</div>
+                    <h3>Odontología</h3>
+                    <p>Sonrisas sanas y estéticas para toda la familia.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🩺</div>
+                    <h3>Medicina General</h3>
+                    <p>Atención primaria cercana y personalizada.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🦴</div>
+                    <h3>Traumatología</h3>
+                    <p>Expertos en el aparato locomotor y recuperación funcional.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">✨</div>
+                    <h3>Dermatología</h3>
+                    <p>Especialistas en la salud y estética de tu piel.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">👂</div>
+                    <h3>Otorrino</h3>
+                    <p>Diagnóstico y tratamiento de oído, nariz y garganta.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="citas" class="bg-light">
+            <div class="container narrow">
+                <h2 class="section-title">Solicita tu Cita Online</h2>
+                <p class="section-subtitle">Completa el formulario y te confirmaremos en menos de 24 horas.</p>
+                <form class="appointment-form">
+                    <div class="form-group">
+                        <label for="name">Nombre Completo</label>
+                        <input type="text" id="name" placeholder="Ej. Juan Pérez" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Teléfono de contacto</label>
+                        <input type="tel" id="phone" placeholder="600 000 000" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="specialty">Especialidad</label>
+                        <select id="specialty">
+                            <option value="">Selecciona una opción</option>
+                            <option value="cardio">Cardiología</option>
+                            <option value="odonto">Odontología</option>
+                            <option value="general">Medicina General</option>
+                            <option value="trauma">Traumatología</option>
+                            <option value="derma">Dermatología</option>
+                            <option value="otorrino">Otorrinolaringología</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-primary btn-block">Solicitar Cita</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <div class="logo">Salus<span>Madrid</span></div>
+                <p>Calle del Bienestar, 123. Madrid Centro.</p>
+                <p>T: 910 000 000 | E: info@salusmadrid.es</p>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacidad</a></li>
+                    <li><a href="#">Aviso Legal</a></li>
+                    <li><a href="#">Cookies</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container copyright">
+            &copy; 2026 Salus Madrid Demo. Todos los derechos reservados.
+        </div>
+    </footer>
+</body>
+</html>
